@@ -89,7 +89,7 @@ Some examples of things I made for other people are [WesleyChess](https://github
 Hardly a week goes by where I don't automate some part of my own or someone else's life.
 
 My logo was made by myself with Blender.
-Check out my other art on my [ArtStation](https://artstation.com/TechnicJelle).
+Check out my other art on my [ArtStation](https://artstation.com/technicjelle).
 
 <!--- region: connect -->
 ## Find me on other platforms
@@ -99,7 +99,7 @@ Check out my other art on my [ArtStation](https://artstation.com/TechnicJelle).
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/technicjelle)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@TechnicJelle)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/technicjelle)
-[![ArtStation](https://img.shields.io/badge/ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white)](https://artstation.com/TechnicJelle)
+[![ArtStation](https://img.shields.io/badge/ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white)](https://artstation.com/technicjelle)
 [![Steam](https://img.shields.io/badge/Steam-101010?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/TechnicJelle)
 
 <!--- region: experiences -->
