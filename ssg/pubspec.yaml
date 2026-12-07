@@ -20,4 +20,4 @@ dependencies:
   xml: ^7.1.0
 
 dev_dependencies:
-  very_good_analysis: ^11.0.0
+  very_good_analysis: ^11.1.0
