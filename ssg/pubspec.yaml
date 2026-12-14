@@ -16,7 +16,7 @@ dependencies:
     git:
       url: https://github.com/TechnicJelle/techs_html_bindings.git
       ref: boring-md
-  uuid: ^4.6.0
+  uuid: ^4.7.0
   xml: ^7.1.0
 
 dev_dependencies:
